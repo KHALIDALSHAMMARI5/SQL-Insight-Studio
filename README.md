@@ -26,7 +26,7 @@ pip install -r requirements.txt
 Run the application:
 
 ```bash
-streamlit run sql_insight_studio.py
+streamlit run Dashborad_SQL.py
 ```
 
 ## Learning Objectives
